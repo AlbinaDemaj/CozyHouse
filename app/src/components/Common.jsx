@@ -6,11 +6,12 @@ import { Button, Field, Modal } from "./ui";
 import { useStore, useToast, newRef } from "../store/store";
 import { ageLabel, shelter } from "../data/shelter";
 import { fmtDate, nextVisitDays, validate, validators, visitSlots } from "../lib/utils";
+import BrandMark from "./BrandMark";
 
 export function Logo({ light }) {
   return (
     <Link to="/" className="flex items-center gap-2" aria-label="Cozy House — home">
-      <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-carrot text-white"><PawPrint size={22} /></span>
+      <BrandMark light={light} className="h-10 w-10" />
       <span className={`whitespace-nowrap font-display text-xl font-semibold sm:text-2xl ${light ? "text-oat" : "text-bark"}`}>Cozy House</span>
     </Link>
   );
